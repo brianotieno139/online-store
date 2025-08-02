@@ -1,0 +1,29 @@
+/* Basic reset and fluid typography */
+html { font-size: 16px; }
+@media (max-width: 576px) { html { font-size: 14px; } }
+
+.hero {
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Navbar spacing */
+.navbar-brand { font-weight: bold; font-size: 1.5rem; }
+
+/* Product card hover effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+.card { transition: transform 0.3s; }
+
+/* Footer links styling */
+footer a:hover { text-decoration: underline; }
+
+/* Responsive tweak */
+@media (max-width: 768px) {
+  .hero { height: 50vh; }
+}
